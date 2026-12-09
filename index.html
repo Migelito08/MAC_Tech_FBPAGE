@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#060913">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%2334d399'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23060913'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='url(%23g)'%3EMT%3C/text%3E%3C/svg%3E">
+  <title>MAC Tech — Custom System Development, IT &amp; Computer Services | Pandi, Bulacan</title>
+  <meta name="description"
+    content="MAC Tech — Custom System Development (POS, Inventory, Booking, Web &amp; Capstone Systems), Computer Repair, IT &amp; Networking Services in Pandi, Bulacan and nationwide remote.">
+  <meta property="og:title" content="MAC Tech — Custom System Development &amp; Local Tech Partner">
+  <meta property="og:description"
+    content="Custom Web &amp; Business Systems, POS &amp; Inventory, Capstone Projects, Computer Repair &amp; Networking at a fair price.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <canvas id="particles"></canvas>
+  <div class="cyber-grid" aria-hidden="true"></div>
+  <div id="cursorAura" aria-hidden="true"></div>
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="blob b3" aria-hidden="true"></div>
+  <div id="progress"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav id="nav">
+    <a class="logo" href="#hero">
+      <img src="brand-avatar.jpg" alt="MAC Tech logo">
+      MAC<span>Tech</span>
+    </a>
+    <button id="burger" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#systems" class="nav-highlight">💻 Systems</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#quote">Get Quote</a></li>
+      <li><a href="#owner">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badges">
+          <div class="badge"><span class="dot"></span> Pandi, Bulacan &amp; Remote Nationwide</div>
+          <div class="badge sys-badge">🚀 Custom System Development</div>
+        </div>
+
+        <h1>
+          <span class="grad">MAC Tech</span>
+          <span class="hero-subline">Custom Systems, IT &amp; Computer Solutions</span>
+        </h1>
+
+        <div class="type-line">
+          <span class="type-prefix">&gt;_</span>
+          <span id="typed"></span><span class="caret"></span>
+        </div>
+
+        <p class="hero-desc">
+          Need a <strong>Custom Business System, POS &amp; Inventory, Booking App, Website, or Capstone
+            Project?</strong>
+          We design and build modern, fast, and affordable systems tailored to your workflow — plus trusted
+          <strong>Computer Repair, Upgrades &amp; Networking Services</strong> at a fair price.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn primary" href="#systems">Explore System Development →</a>
+          <a class="btn ghost" href="#quote">Build a Free Quote</a>
+          <a class="btn emerald" href="https://www.facebook.com/profile.php?id=61580406232498" target="_blank"
+            rel="noopener">📘 Facebook Page</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><b data-count="100" data-suffix="%">0%</b><small>Custom-Built Systems</small></div>
+          <div class="stat"><b data-count="8" data-suffix="+">0+</b><small>Tech &amp; IT Services</small></div>
+          <div class="stat"><b>Fair</b><small>Presyong Kaibigan</small></div>
+          <div class="stat"><b>Fast</b><small>Support &amp; Turnaround</small></div>
+        </div>
+      </div>
+
+      <div class="brand-wrap">
+        <div class="brand-glow" aria-hidden="true"></div>
+        <div class="brand-ring" id="brandRing" title="Click for a surprise!">
+          <img src="brand-avatar.jpg" alt="MAC Tech brand avatar">
+        </div>
+        <div class="float-chip c1">💻 Custom Systems</div>
+        <div class="float-chip c2">🔧 Quality Repairs</div>
+        <div class="float-chip c3">💸 Fair Prices</div>
+        <div class="click-hint">✨ Tip: Click the MAC Tech avatar</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee">
+      <span class="hl">✦ CUSTOM SYSTEM DEVELOPMENT</span>
+      <span class="hl2">✦ POS &amp; INVENTORY SYSTEMS</span>
+      <span class="hl">✦ WEB APPS &amp; WEBSITES</span>
+      <span class="hl2">✦ CAPSTONE &amp; THESIS SYSTEMS</span>
+      <span>✦ BOOKING &amp; MANAGEMENT</span>
+      <span>✦ COMPUTER REPAIR</span>
+      <span>✦ NETWORKING &amp; IT SUPPORT</span>
+      <span>✦ PC UPGRADES &amp; BUILDS</span>
+      <span>✦ PANDI, BULACAN</span>
+      <span class="hl">✦ CUSTOM SYSTEM DEVELOPMENT</span>
+      <span class="hl2">✦ POS &amp; INVENTORY SYSTEMS</span>
+      <span class="hl">✦ WEB APPS &amp; WEBSITES</span>
+      <span class="hl2">✦ CAPSTONE &amp; THESIS SYSTEMS</span>
+      <span>✦ BOOKING &amp; MANAGEMENT</span>
+      <span>✦ COMPUTER REPAIR</span>
+      <span>✦ NETWORKING &amp; IT SUPPORT</span>
+      <span>✦ PC UPGRADES &amp; BUILDS</span>
+      <span>✦ PANDI, BULACAN</span>
+    </div>
+  </div>
+
+  <!-- ============ FLAGSHIP: CUSTOM SYSTEM DEVELOPMENT ============ -->
+  <section id="systems">
+    <div class="flagship-banner reveal">
+      <div class="sys-top">
+        <div>
+          <div class="sys-pill-badge">⭐ Flagship Service · Pag-gawa ng System</div>
+          <h2 class="section-title">Custom <em>System Development</em> built for your needs</h2>
+          <p class="section-sub">
+            Mula sa maliit na negosyo hanggang sa school capstone o company dashboard — ginagawa naming mabilis,
+            moderno, at madaling gamitin ang system mo. <strong>Walang bloated fees, saktong-sakto sa proseso
+              mo.</strong>
+          </p>
+        </div>
+        <a class="btn primary" href="#quote" id="jumpToSystemQuote">Start Your System →</a>
+      </div>
+
+      <!-- Interactive System Type Tabs -->
+      <div class="sys-tabs" role="tablist" aria-label="System types we build">
+        <button class="sys-tab active" data-sys="pos" role="tab" aria-selected="true">🧾 POS &amp; Inventory</button>
+        <button class="sys-tab" data-sys="booking" role="tab" aria-selected="false">📅 Booking &amp; Business</button>
+        <button class="sys-tab" data-sys="capstone" role="tab" aria-selected="false">🎓 Capstone &amp; School</button>
+        <button class="sys-tab" data-sys="webapp" role="tab" aria-selected="false">🌐 Web Apps &amp; Sites</button>
+      </div>
+
+      <!-- Dynamic Showcase Area -->
+      <div class="sys-showcase" id="sysShowcase">
+        <div class="sys-info" id="sysInfo">
+          <h3 id="sysTitle">POS &amp; Inventory Management System</h3>
+          <p class="sys-lead" id="sysLead">
+            Real-time sales tracking, automatic stock deduction, low-stock alerts, and instant daily/monthly profit
+            reports — designed for speed at the counter.
+          </p>
+          <ul class="sys-features" id="sysFeatures">
+            <li><span class="chk">✓</span> Fast Cashier &amp; Barcode POS</li>
+            <li><span class="chk">✓</span> Real-Time Stock &amp; Low-Stock Alerts</li>
+            <li><span class="chk">✓</span> Printable Receipts &amp; Sales Reports</li>
+            <li><span class="chk">✓</span> Role-Based Admin &amp; Staff Login</li>
+          </ul>
+          <div class="sys-ideal" id="sysIdeal">
+            <strong>Ideal for:</strong> Retail shops, mini-marts, pharmacies, hardware stores, milk tea / cafes, and
+            wholesalers.
+          </div>
+          <div class="sys-actions">
+            <a class="btn primary" href="#quote" id="inquireThisSys">Inquire About This System →</a>
+            <a class="btn ghost" href="https://miguel-capiral.github.io" target="_blank" rel="noopener">View Developer
+              Portfolio ↗</a>
+          </div>
+        </div>
+
+        <!-- Live Interactive Dashboard Mockup -->
+        <div class="mock-window" aria-label="Interactive system preview">
+          <div class="mock-bar">
+            <div class="mock-dots"><i></i><i></i><i></i></div>
+            <div class="mock-url" id="mockUrl">mactech-pos.local/dashboard</div>
+            <div class="mock-status">LIVE PREVIEW</div>
+          </div>
+          <div class="mock-body">
+            <div class="mock-metrics" id="mockMetrics">
+              <div class="mock-metric">
+                <small>Today's Sales</small>
+                <b>₱24,850</b>
+                <span>▲ +18.4%</span>
+              </div>
+              <div class="mock-metric">
+                <small>Items Sold</small>
+                <b>142</b>
+                <span>Active POS</span>
+              </div>
+              <div class="mock-metric">
+                <small>Low Stock</small>
+                <b>3 Alerts</b>
+                <span>Auto-Tracked</span>
+              </div>
+            </div>
+
+            <div class="mock-chart">
+              <div class="mock-chart-head">
+                <span id="mockChartTitle">Weekly Revenue Analytics</span>
+                <span class="mono" style="color:var(--accent2)">SYNCED ●</span>
+              </div>
+              <div class="mock-bars" id="mockBars">
+                <div class="mock-bar-col" style="height:48%"></div>
+                <div class="mock-bar-col" style="height:64%"></div>
+                <div class="mock-bar-col" style="height:56%"></div>
+                <div class="mock-bar-col" style="height:82%"></div>
+                <div class="mock-bar-col" style="height:74%"></div>
+                <div class="mock-bar-col" style="height:95%"></div>
+                <div class="mock-bar-col" style="height:88%"></div>
+              </div>
+            </div>
+
+            <div class="mock-rows" id="mockRows">
+              <div class="mock-row">
+                <strong>INV-2048 · Receipt Printed</strong>
+                <span class="tag">₱1,450 · PAID</span>
+              </div>
+              <div class="mock-row">
+                <strong>Stock Updated · Auto-Deducted</strong>
+                <span class="tag">DATABASE OK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Step System Development Process -->
+      <div class="process-grid">
+        <div class="step-card reveal zoom">
+          <span class="step-num">STEP 01</span>
+          <h4>Free Consultation</h4>
+          <p>Pag-usapan natin ang gusto mong features, workflow, timeline, at budget — libre at walang commitment.</p>
+        </div>
+        <div class="step-card reveal zoom">
+          <span class="step-num">STEP 02</span>
+          <h4>UI/UX &amp; Database Design</h4>
+          <p>Malinis at madaling gamitin na interface, maayos na database schema, at mobile/desktop-ready layout.</p>
+        </div>
+        <div class="step-card reveal zoom">
+          <span class="step-num">STEP 03</span>
+          <h4>Development &amp; QA Testing</h4>
+          <p>Regular progress updates habang ginagawa ang system, sinisigurong bug-free, mabilis, at secure.</p>
+        </div>
+        <div class="step-card reveal zoom">
+          <span class="step-num">STEP 04</span>
+          <h4>Launch, Training &amp; Support</h4>
+          <p>Deployment sa local PC o online hosting, walkthrough/training, at after-launch technical support.</p>
+        </div>
+      </div>
+
+      <!-- Tech Stack Strip -->
+      <div class="stack-strip">
+        <span class="stack-label">Tech Stack:</span>
+        <span class="stack-pill">HTML5 / CSS3 / JS</span>
+        <span class="stack-pill">React / Next.js</span>
+        <span class="stack-pill">Node.js</span>
+        <span class="stack-pill">PHP / Laravel</span>
+        <span class="stack-pill">Python</span>
+        <span class="stack-pill">MySQL / Firebase</span>
+        <span class="stack-pill">REST APIs</span>
+        <span class="stack-pill">Local &amp; Cloud Hosting</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ALL SERVICES WITH FILTER ============ -->
+  <section id="services">
+    <div class="section-head reveal">
+      <div class="section-tag">Complete Solutions</div>
+      <h2 class="section-title">All Services at a <em>fair price</em></h2>
+      <p class="section-sub">
+        From custom software systems to hardware repair, PC builds, and office networking — one trusted local tech
+        partner for everything you need.
+      </p>
+    </div>
+
+    <div class="filter-bar reveal" role="group" aria-label="Filter services by category">
+      <button class="filter-btn active" data-filter="all">All Services (8)</button>
+      <button class="filter-btn" data-filter="system">💻 System &amp; Web</button>
+      <button class="filter-btn" data-filter="repair">🔧 Repair &amp; Upgrades</button>
+      <button class="filter-btn" data-filter="network">🌐 Networking &amp; IT</button>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc glass-card featured-svc reveal zoom" data-cat="system">
+        <div class="svc-top">
+          <div class="svc-icon">💻</div>
+          <span class="svc-tag">★ MOST POPULAR</span>
+        </div>
+        <h3>Custom Business &amp; Web Systems</h3>
+        <p>Tailor-made POS, Inventory, Billing, Booking, HR/Payroll, and Admin Dashboards built cleanly from scratch to
+          automate your daily operations.</p>
+        <div class="svc-foot">
+          <span>Local or Online</span>
+          <a href="#quote" class="quick-quote" data-pick="Custom System Development">Get Quote →</a>
+        </div>
+      </div>
+
+      <div class="svc glass-card featured-svc reveal zoom" data-cat="system">
+        <div class="svc-top">
+          <div class="svc-icon">🎓</div>
+          <span class="svc-tag">STUDENT FRIENDLY</span>
+        </div>
+        <h3>Capstone &amp; Thesis System Dev</h3>
+        <p>Full-stack web or desktop systems for IT/CS students — complete with clean source code, database setup,
+          testing, and clear walkthroughs for your defense.</p>
+        <div class="svc-foot">
+          <span>Budget-Friendly</span>
+          <a href="#quote" class="quick-quote" data-pick="Capstone / Thesis System">Get Quote →</a>
+        </div>
+      </div>
+
+      <div class="svc glass-card reveal zoom" data-cat="repair">
+        <div class="svc-top">
+          <div class="svc-icon">🖥️</div>
+          <span class="svc-tag">DIAGNOSIS FIRST</span>
+        </div>
+        <h3>Computer Repair &amp; Troubleshooting</h3>
+        <p>Slow PC? Won't boot? Blue screen? We diagnose and fix hardware and software problems for desktops and laptops
+          — with honest advice before any repair.</p>
+        <div class="svc-foot">
+          <span>Free Check-up Quote</span>
+          <a href="#quote" class="quick-quote" data-pick="Computer Repair &amp; Troubleshooting">Get Quote →</a>
+        </div>
+      </div>
+
+      <div class="svc glass-card reveal zoom" data-cat="network">
+        <div class="svc-top">
+          <div class="svc-icon">🌐</div>
+          <span class="svc-tag">HOME &amp; OFFICE</span>
+        </div>
+        <h3>Networking Services</h3>
+        <p>LAN/WAN setup, Wi-Fi installation and optimization, router configuration, and structured cabling for homes,
+          offices, and piso-WiFi setups.</p>
+        <div class="svc-foot">
+          <span>Clean Cabling</span>
+          <a href="#quote" class="quick-quote" data-pick="Networking Services">Get Quote →</a>
+        </div>
+      </div>
+
+      <div class="svc glass-card reveal zoom" data-cat="network">
+        <div class="svc-top">
+          <div class="svc-icon">🛠️</div>
+          <span class="svc-tag">IT SUPPORT</span>
+        </div>
+        <h3>IT Support &amp; Maintenance</h3>
+        <p>System maintenance, OS &amp; software installation, virus removal, data backup, and workstation setup for
+          small businesses and home users.</p>
+        <div class="svc-foot">
+          <span>Fast Turnaround</span>
+          <a href="#quote" class="quick-quote" data-pick="IT Support &amp; Maintenance">Get Quote →</a>
+        </div>
+      </div>
+
+      <div class="svc glass-card reveal zoom" data-cat="repair">
+        <div class="svc-top">
+          <div class="svc-icon">⚡</div>
+          <span class="svc-tag">PERFORMANCE</span>
+        </div>
+        <h3>Upgrades &amp; Custom PC Builds</h3>
+        <p>RAM, SSD, and GPU upgrades, plus custom PC builds matched to your exact budget — whether for work, school,
+          editing, or gaming.</p>
+        <div class="svc-foot">
+          <span>Optimized Builds</span>
+          <a href="#quote" class="quick-quote" data-pick="PC Upgrades &amp; Custom Build">Get Quote →</a>
+        </div>
+      </div>
+
+      <div class="svc glass-card reveal zoom" data-cat="repair">
+        <div class="svc-top">
+          <div class="svc-icon">🛒</div>
+          <span class="svc-tag">PARTS &amp; GEAR</span>
+        </div>
+        <h3>Tech Products &amp; Accessories</h3>
+        <p>Quality computer parts, peripherals, and accessories — keyboards, mice, cables, SSDs, RAM, and more at fair
+          local prices.</p>
+        <div class="svc-foot">
+          <span>Fair Local Prices</span>
+          <a href="#quote" class="quick-quote" data-pick="Tech Products &amp; Accessories">Inquire →</a>
+        </div>
+      </div>
+
+      <div class="svc glass-card reveal zoom" data-cat="network">
+        <div class="svc-top">
+          <div class="svc-icon">🚚</div>
+          <span class="svc-tag">CONVENIENT</span>
+        </div>
+        <h3>Home &amp; On-Site Service</h3>
+        <p>Can't bring your unit to us? We offer home and office on-site service around Pandi and nearby areas in
+          Bulacan — we come to you.</p>
+        <div class="svc-foot">
+          <span>Pandi &amp; Nearby</span>
+          <a href="#quote" class="quick-quote" data-pick="Home / On-Site Service">Book Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="price-note reveal">
+      💬 Message us for a <b>free quote</b> — no hidden charges, no overpricing. <b>Presyong kaibigan, serbisyong
+        dekalidad!</b>
+    </p>
+  </section>
+
+  <!-- ============ INTERACTIVE QUOTE BUILDER ============ -->
+  <section id="quote">
+    <div class="section-head center reveal">
+      <div class="section-tag">Instant Inquiry Builder</div>
+      <h2 class="section-title">Get a <em>Free Quote</em> in seconds</h2>
+      <p class="section-sub">
+        Piliin lang ang kailangan mo sa baba — automatic na gagawin ang message mo para diretso send na sa Facebook
+        Messenger o Email!
+      </p>
+    </div>
+
+    <div class="quote-box glass-card reveal zoom">
+      <div>
+        <div class="form-group">
+          <label>1. Anong service ang kailangan mo?</label>
+          <div class="option-pills" id="qServicePills">
+            <button type="button" class="opt-pill active" data-val="Custom System Development">💻 Custom System</button>
+            <button type="button" class="opt-pill" data-val="Capstone / Thesis System">🎓 Capstone System</button>
+            <button type="button" class="opt-pill" data-val="Website / Landing Page">🌐 Website</button>
+            <button type="button" class="opt-pill" data-val="Computer Repair & Troubleshooting">🖥️ PC Repair</button>
+            <button type="button" class="opt-pill" data-val="PC Upgrades & Custom Build">⚡ PC Upgrade/Build</button>
+            <button type="button" class="opt-pill" data-val="Networking Services">🌐 Networking</button>
+            <button type="button" class="opt-pill" data-val="IT Support &amp; Maintenance">🛠️ IT Support</button>
+            <button type="button" class="opt-pill" data-val="Tech Products &amp; Accessories">🛒 Tech Products</button>
+            <button type="button" class="opt-pill" data-val="Home / On-Site Service">🚚 Home Service</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>2. Target Timeline / Urgency</label>
+          <div class="option-pills" id="qUrgencyPills">
+            <button type="button" class="opt-pill active" data-val="As soon as possible (Urgent)">⚡ Urgent /
+              ASAP</button>
+            <button type="button" class="opt-pill" data-val="Within 1–2 weeks">📅 1–2 Weeks</button>
+            <button type="button" class="opt-pill" data-val="Flexible / Just inquiring">💬 Just Inquiring</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="qName">3. Your Name (Optional)</label>
+          <input class="input-field" id="qName" type="text" placeholder="e.g. Juan Dela Cruz">
+        </div>
+
+        <div class="form-group" style="margin-bottom:0">
+          <label for="qDetails">4. Short Details (System features, PC issue, or location)</label>
+          <textarea class="input-field" id="qDetails"
+            placeholder="e.g. Gusto ko po magpagawa ng POS + Inventory system para sa hardware shop namin sa Pandi..."></textarea>
+        </div>
+      </div>
+
+      <div class="quote-preview">
+        <div>
+          <h4>✨ Ready-to-Send Message</h4>
+          <div class="preview-msg" id="previewMsg"></div>
+        </div>
+        <div>
+          <div class="quote-btns">
+            <button type="button" class="btn primary" id="copyAndFbBtn">📋 Copy Message &amp; Open Facebook</button>
+            <a class="btn ghost" id="sendEmailBtn" href="mailto:miguelandrewcapiral730@gmail.com">✉️ Send via Email</a>
+            <button type="button" class="btn emerald" id="copyOnlyBtn">📄 Copy Message Only</button>
+          </div>
+          <div class="copy-feedback" id="copyFeedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section id="why">
+    <div class="section-head center reveal">
+      <div class="section-tag">Why MAC Tech</div>
+      <h2 class="section-title">Why clients <em>trust us</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why glass-card reveal zoom">
+        <span class="ic">🎓</span>
+        <b>BSIT Professional</b>
+        <small>Run by a BSIT Web &amp; App Development graduate (1.57 GWA) with real industry IT experience.</small>
+      </div>
+      <div class="why glass-card reveal zoom">
+        <span class="ic">💻</span>
+        <b>Clean, Modern Systems</b>
+        <small>Systems built with clean UI, reliable databases, and proper QA testing — built to last.</small>
+      </div>
+      <div class="why glass-card reveal zoom">
+        <span class="ic">💸</span>
+        <b>Fair &amp; Honest Pricing</b>
+        <small>Clear quotation before any project or repair starts. Walang hidden charges, presyong kaibigan.</small>
+      </div>
+      <div class="why glass-card reveal zoom">
+        <span class="ic">🤝</span>
+        <b>After-Service Support</b>
+        <small>Hindi ka namin iiwan pagkatapos ng turnover — may guide, walkthrough, at mabilis na support.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT THE OWNER ============ -->
+  <section id="owner">
+    <div class="section-head reveal">
+      <div class="section-tag">Meet the Owner</div>
+      <h2 class="section-title">The developer &amp; tech specialist <em>behind MAC Tech</em></h2>
+    </div>
+    <div class="owner-grid">
+      <div class="owner-photo-wrap reveal left">
+        <div class="owner-ring">
+          <img src="owner-photo.jpg" alt="Miguel Andrew Capiral — Owner of MAC Tech">
+        </div>
+      </div>
+      <div class="owner-text reveal right">
+        <div class="owner-name">Miguel Andrew Capiral</div>
+        <div class="owner-role">Founder · System Developer &amp; IT Specialist</div>
+        <p>
+          MAC Tech is owned and operated by <strong>Miguel Andrew Capiral</strong>, a
+          <strong>Bachelor of Science in Information Technology</strong> graduate specializing in
+          <strong>Web and Application Development</strong> from <strong>Bulacan State University</strong>,
+          graduating with a <strong>1.57 GWA</strong>.
+        </p>
+        <p>
+          Miguel trained as an <strong>IT Specialist Intern at Lexie Staffing and Business Consulting</strong>,
+          where he troubleshot hardware, software, and network issues, configured server and internet
+          connections across company branches, and deployed and refurbished computers — combining hands-on
+          IT operations with full-stack system development.
+        </p>
+        <p>
+          Whether you need a <strong>custom business system, capstone project, network setup, or computer
+            repair</strong>,
+          every project at MAC Tech is handled personally by a trained IT professional —
+          <strong>hindi hula-hula, siguradong gawa.</strong>
+        </p>
+        <div class="cred-chips">
+          <span class="chip">🎓 BSIT Graduate — 1.57 GWA</span>
+          <span class="chip">💻 System &amp; Web Developer</span>
+          <span class="chip">💼 IT Specialist Experience</span>
+          <span class="chip">🌐 LAN/WAN &amp; Cisco</span>
+          <span class="chip">🔧 Hardware Repair</span>
+          <span class="chip">✅ QA Testing</span>
+        </div>
+        <a class="btn ghost owner-link" href="https://miguel-capiral.github.io" target="_blank" rel="noopener">View Full
+          Portfolio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="section-head center reveal">
+      <div class="section-tag">Common Questions</div>
+      <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item reveal open">
+        <button class="faq-q" type="button">
+          <span>Magkano magpagawa ng Custom System sa MAC Tech?</span>
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a">
+          Depende po sa complexity at features ng system (hal. basic landing page, POS &amp; Inventory, booking system,
+          o full capstone project). May flexible packages kami na swak sa budget ng mga small businesses at estudyante.
+          Message lang para sa libreng quotation!
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">
+          <span>Tumatanggap ba kayo ng School Capstone o Thesis Systems?</span>
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a">
+          Oo naman! Gumagawa kami ng clean, well-structured web at desktop systems para sa IT/CS capstone projects —
+          kasama na ang database setup, testing, at malinaw na walkthrough para handa kayo sa defense.
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">
+          <span>Taga-malayo ako (outside Bulacan) — pwede ba magpagawa ng system?</span>
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a">
+          Yes! Para sa Custom System Development at Website Creation, tumatanggap kami ng clients kahit saan sa
+          Pilipinas (100% remote meetings, online demos, at cloud/local deployment). Para sa PC Repair at Networking,
+          available kami sa Pandi at karatig-bayan sa Bulacan.
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">
+          <span>May Home Service ba kayo para sa computer repair o networking?</span>
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a">
+          Yes! Nag-ooffer kami ng home at office on-site service sa Pandi, Bulacan at nearby areas (Bocaue, Santa Maria,
+          Balagtas, Plaridel, Bustos, Malolos). Mag-message lang para ma-schedule natin.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="contact-card reveal zoom">
+      <div class="section-tag" style="justify-content:center;display:flex">Get In Touch</div>
+      <h2>Ready to build your <em>System</em> or fix your PC?</h2>
+      <p>
+        Send us a message on Facebook or reach out directly — we respond fast!
+        Free consultation for custom systems, and free diagnosis &amp; quotation before any repair starts.
+      </p>
+      <div class="contact-row">
+        <a class="btn primary" href="https://www.facebook.com/profile.php?id=61580406232498" target="_blank"
+          rel="noopener">📘 Message us on Facebook</a>
+        <a class="btn ghost" href="mailto:miguelandrewcapiral730@gmail.com">✉️ Email Us Directly</a>
+        <a class="btn emerald" href="tel:09397189365">📞 Call / Text 0939 718 9365</a>
+      </div>
+
+      <div class="contact-links">
+        <a href="tel:09397189365">📞 0939 718 9365</a>
+        <a href="mailto:miguelandrewcapiral730@gmail.com">✉️ miguelandrewcapiral730@gmail.com</a>
+        <span>📍 Pandi, Bulacan, Philippines</span>
+      </div>
+
+      <div class="coverage-tags">
+        <span>🌐 Nationwide Remote (System Dev)</span>
+        <span>📍 Pandi</span>
+        <span>📍 Santa Maria</span>
+        <span>📍 Bocaue</span>
+        <span>📍 Balagtas</span>
+        <span>📍 Plaridel</span>
+        <span>📍 Malolos</span>
+      </div>
+
+      <div class="hours">🕒 Open <b>Monday – Saturday</b> · Message us anytime, we reply fast!</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 <b>MAC Tech</b> · Custom System Development &amp; Your Local Tech Partner · Pandi, Bulacan
+  </footer>
+
+  <!-- Floating Quick Actions -->
+  <div class="floating-stack">
+    <a class="fab fb-fab" href="https://www.facebook.com/profile.php?id=61580406232498" target="_blank" rel="noopener"
+      aria-label="Message MAC Tech on Facebook" title="Message us on Facebook">💬</a>
+    <button class="fab" id="toTop" aria-label="Back to top" title="Back to top">↑</button>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
